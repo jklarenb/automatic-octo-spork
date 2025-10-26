@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<permissions>
+
+    <privapp-permissions package="com.google.android.apps.messaging">
+        <permission name="android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS"/>
+        <permission name="android.permission.MODIFY_PHONE_STATE"/>
+        <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
+        <permission name="android.permission.READ_PRECISE_PHONE_STATE"/>
+        <permission name="android.permission.SCHEDULE_EXACT_ALARM"/>
+        <permission name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER"/>
+        <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+        <permission name="android.permission.SATELLITE_COMMUNICATION"/>
+        <permission name="com.google.android.apps.stargate.permission.SEND_EMERGENCY_INTENTS"/>
+        <permission name="com.google.android.apps.stargate.permission.END_EMERGENCY_INTENTS"/>
+        <!-- QUERY_USERS permission to call the UserManager#isMainUser system API
+         from the privileged messaging app. -->
+        <permission name="android.permission.QUERY_USERS"/>
+        <permission name="com.google.android.apps.messaging.emergency.permission.START_ESOS_CONVERSATION"/>
+    </privapp-permissions>
+
+ </permissions>
